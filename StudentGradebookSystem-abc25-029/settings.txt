@@ -1,0 +1,6 @@
+﻿0#34#Fail
+35#39#Supp
+40#59#Pass
+60#69#Credit
+70#79#Merit
+80#100#Distinction

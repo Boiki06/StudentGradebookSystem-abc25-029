@@ -1,0 +1,8 @@
+﻿100#admin@scis.bw#pass@123#System#Admin#M#71710000#Admin#01/01/2026
+200#registrar@scis.bw#pass@123#Elias#Emmanuel#M#72720000#Registrar#02/01/2026
+300#alice@scis.bw#pass@123#Alice#Johnson#F#74740000#Lecturer#03/01/2026
+400#laone@scis.bw#pass@123#Laone#Malema#F#75750000#Lecturer#04/01/2026
+500#kagiso@scis.bw#pass@123#Kagiso#Mokgosi#M#76760000#Lecturer#05/01/2026
+600#prosper@scis.bw#pass@123#Prosper#Smith#M#77770000#Lecturer#06/01/2026
+700#adminassistant@scis.bw#pass@123#Neo#Molefe#F#78780000#Admin Assistant#07/01/2026
+800#staff@scis.bw#pass@123#Brian#Mosweu#M#79790000#Registrar#08/01/2026
